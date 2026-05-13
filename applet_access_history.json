@@ -1,0 +1,37 @@
+{
+  "applets": [{
+    "lastAccessTime": "2026-05-13T21:06:10.023248Z",
+    "firstAccessTime": "2026-03-15T00:04:02.791575Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "8e13e0fe-3ab7-42de-91ae-35a360f38388"
+      }
+    },
+    "name": "MEXC Sniper: Meta-Trading Simulator",
+    "description": "Hochhebel-Futures Simulator (MEXC) mit KI-Meta-Wahrnehmung. Spezialisiert auf die 10€ -\u003e 1000€ Challenge durch Früherkennung von Broker-Manipulationen, Liquidity-Clusters und adaptives Lernen."
+  }, {
+    "lastAccessTime": "2026-05-06T10:56:53.286973Z",
+    "firstAccessTime": "2026-05-05T13:43:03.858130Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "d5d24ba7-3e96-4430-863c-f771531ac8a0"
+      }
+    },
+    "name": "DOLP Future Engine 2.0",
+    "description": "Advanced analytical intelligence system based on the DOLP Framework for truth filtering, market intelligence, and future scenario modeling.",
+    "runtimeType": 1
+  }, {
+    "lastAccessTime": "2026-03-24T14:45:59.602488Z",
+    "firstAccessTime": "2026-03-10T09:18:58.419600Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "9a731452-4803-4016-8c29-82e233c3c270"
+      }
+    },
+    "name": "DolphineX – DOLP Framework – Web3 PRAXISLERNRÄUME",
+    "description": "Eine vollständige, responsive Web-App zum Erlernen von Web3-Grundlagen in simulierten Praxisräumen."
+  }]
+}
